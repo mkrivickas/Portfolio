@@ -676,6 +676,42 @@ section {
     }
 }
 
+.cv-menu {
+    position: relative;
+    summary {
+        cursor: pointer;
+        &::-webkit-details-marker {
+            display: none;
+        }
+    }
+    .cv-options {
+        position: absolute;
+        top: calc(100% + 0.5rem);
+        left: 0;
+        z-index: 5;
+        width: 100%;
+        background-color: var(--color-grey-5);
+        border: 1px solid var(--color-secondary);
+        border-radius: var(--br-sm-2);
+        box-shadow: var(--box-shadow-1);
+        overflow: hidden;
+        a {
+            display: block;
+            padding: 0.8rem 2rem;
+            font-weight: 600;
+            &:hover,
+            &:focus {
+                background-color: var(--color-secondary);
+            }
+        }
+    }
+}
+
+.submit-btn .cv-menu .cv-options {
+    top: auto;
+    bottom: calc(100% + 0.5rem);
+}
+
 .main-title {
     text-align: center;
     h2 {
