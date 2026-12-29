@@ -5,7 +5,7 @@
         <meta http-equiv="X-UA-Compatible" content="IE=edge" />
         <meta name="viewport" content="width=device-width, initial-scale=1.0" />
         <title>Portfolio</title>
-        <link rel="stylesheet" href="styles/styles.css" />
+        <link rel="stylesheet" href="styles/styles.css?v=3" />
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
         <link
@@ -374,8 +374,8 @@
                     Family history research, photography and this website. Pick
                     a parish or a photo to explore.
                 </p>
-                <h3 class="port-heading">Genealogy research</h3>
-                <p>
+                <h3 class="stat-title">Genealogy research</h3>
+                <p class="port-lead">
                     I search church registers for birth, marriage and death
                     records and build family trees. These are the 20 parishes I
                     work with, for records up to 1918.
@@ -405,14 +405,17 @@
                         <ul class="parish-list" id="parish-list"></ul>
                     </div>
                 </div>
-                <a
-                    class="port-link"
+                <div class="btn-con port-btn">
+                    <a
+                        class="main-btn"
                     href="https://www.geneatlas.lt/genealogists/mindaugas-krivickas?lang=lt"
                     target="_blank"
                     rel="noopener"
-                    >Contact me on GeneAtlas</a
-                >
-                <h3 class="port-heading">Photography</h3>
+                        ><span class="btn-text">Contact me on GeneAtlas</span
+                        ><span class="btn-icon"><i class="fas fa-sitemap"></i></span
+                    ></a>
+                </div>
+                <h3 class="stat-title">Photography</h3>
                 <div class="portfolios">
                     <button class="portfolio-item" type="button" data-photo="0">
                         <img src="img/photo-seashore.jpg" alt="Rocky seashore after sunset" />
@@ -432,17 +435,20 @@
                         <span>More photos on 500px</span>
                     </a>
                 </div>
-                <h3 class="port-heading">This website</h3>
-                <p>
+                <h3 class="stat-title">This website</h3>
+                <p class="port-lead">
                     My personal page, kept up to date with AI-assisted coding.
                 </p>
-                <a
-                    class="port-link"
+                <div class="btn-con port-btn">
+                    <a
+                        class="main-btn"
                     href="https://github.com/mkrivickas/Portfolio"
                     target="_blank"
                     rel="noopener"
-                    >View the source on GitHub</a
-                >
+                        ><span class="btn-text">View the source on GitHub</span
+                        ><span class="btn-icon"><i class="fab fa-github"></i></span
+                    ></a>
+                </div>
                 <dialog class="photo-dialog" id="photo-dialog" aria-label="Photo viewer">
                     <img src="img/photo-seashore.jpg" alt="" />
                     <div class="photo-bar">
@@ -766,6 +772,6 @@
         <div class="theme-btn">
             <i class="fas fa-adjust"></i>
         </div>
-        <script src="app.js"></script>
+        <script src="app.js?v=3"></script>
     </body>
 </html>

@@ -287,7 +287,9 @@ section {
     box-shadow: 1px 2px 15px rgba(0, 0, 0, 0.1);
 }
 .skill-group h5 {
-    font-size: 1.2rem;
+    font-size: 1.3rem;
+    font-weight: 600;
+    text-transform: uppercase;
     margin-bottom: 0.7rem;
 }
 .skill-group h5 i {
@@ -385,19 +387,22 @@ section {
     text-align: center;
 }
 
-.port-heading {
-    font-size: 1.6rem;
-    margin: 3.5rem 0 1rem;
+.port-lead {
+    max-width: 50rem;
+    margin: 0 auto;
+    text-align: center;
+    line-height: 2rem;
+    color: var(--color-grey-1);
 }
-.port-link {
-    margin-top: 1.5rem;
-    border-bottom: 2px solid var(--color-secondary);
-    font-weight: 600;
+.port-btn {
+    justify-content: center;
+    margin: 2rem 0 4rem;
 }
 
 .parish-explorer {
     display: grid;
-    grid-template-columns: 3fr 2fr;
+    grid-template-columns: minmax(0, 30rem) minmax(0, 28rem);
+    justify-content: center;
     grid-gap: 2rem;
     margin-top: 2rem;
 }
@@ -424,7 +429,7 @@ section {
 }
 .parish-marker text {
     fill: var(--color-white);
-    font-size: 15px;
+    font-size: 17px;
 }
 .parish-marker:hover text,
 .parish-marker:focus-visible text,
@@ -445,13 +450,14 @@ section {
     flex-direction: column;
 }
 .parish-panel label {
-    font-weight: 600;
+    font-weight: 500;
+    text-transform: uppercase;
 }
 .parish-panel input {
     width: 100%;
     margin: 0.5rem 0;
     padding: 0.7rem 1.1rem;
-    border: 1px solid var(--color-grey-3);
+    border: none;
     border-radius: 30px;
     background-color: var(--color-grey-5);
     color: var(--color-white);
@@ -486,7 +492,7 @@ section {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
     grid-gap: 2rem;
-    margin-top: 1rem;
+    margin-bottom: 4rem;
 }
 .portfolio-item {
     position: relative;
@@ -837,7 +843,7 @@ section {
 
 @media screen and (max-width: 1070px) {
     .parish-explorer {
-        grid-template-columns: 1fr;
+        grid-template-columns: minmax(0, 36rem);
     }
 }
 @media screen and (max-width: 700px) {
@@ -855,5 +861,21 @@ section {
     .parish-marker:focus-visible text,
     .parish-marker.is-picked text {
         display: block;
+    }
+}
+
+.main-title h2 .bg-text {
+    white-space: nowrap;
+}
+@media screen and (min-width: 661px) and (max-width: 1250px) {
+    .portfolio-more {
+        grid-column: 1 / -1;
+        height: 160px;
+    }
+}
+@media screen and (max-width: 700px) {
+    .port-btn .btn-text {
+        padding: 0 1rem;
+        font-size: 1rem;
     }
 }
