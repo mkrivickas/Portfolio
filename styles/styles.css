@@ -916,6 +916,8 @@ section {
 }
 .contact-content-con .right-contact .submit-btn {
     display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
     justify-content: flex-start;
 }
 
@@ -935,6 +937,16 @@ section {
     align-self: flex-start;
     align-items: center;
     overflow: hidden;
+}
+button.main-btn {
+    background: none;
+    font-family: inherit;
+    font-size: inherit;
+    cursor: pointer;
+}
+.form-status {
+    margin-top: 1rem;
+    line-height: 2rem;
 }
 .main-btn .btn-text {
     padding: 0 2rem;

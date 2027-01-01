@@ -203,8 +203,28 @@ function initPhotoViewer() {
     });
 }
 
+// The site has no server, so the form hands the message to the visitor's email app
+function initContactForm() {
+    const form = document.getElementById('contact-form');
+    const status = document.getElementById('form-status');
+    form.addEventListener('submit', (e) => {
+        e.preventDefault();
+        const data = new FormData(form);
+        const value = (name) => data.get(name).trim();
+        const body = `${value('message')}\n\n${value('name')}\n${value('email')}`;
+        window.location.href =
+            'mailto:mkrivickas@gmail.com?subject=' +
+            encodeURIComponent(value('subject')) +
+            '&body=' +
+            encodeURIComponent(body.replace(/\r?\n/g, '\r\n'));
+        status.textContent =
+            'Your email app should open with the message ready. Press Send there. If nothing opens, please write to mkrivickas@gmail.com.';
+    });
+}
+
 initNavigation();
 initTheme();
 initCvMenus();
 initParishExplorer();
 initPhotoViewer();
+initContactForm();
