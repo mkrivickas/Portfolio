@@ -1,64 +1,82 @@
-(function () {
-    [...document.querySelectorAll('.control')].forEach((button) => {
-        button.addEventListener('click', function () {
-            document
-                .querySelector('.active-btn')
-                .classList.remove('active-btn');
-            this.classList.add('active-btn');
-            document.querySelector('.active').classList.remove('active');
-            document.getElementById(button.dataset.id).classList.add('active');
-        });
+'use strict';
+
+// Rows: place, map x, map y, church, GeneAtlas page
+const parishes = [
+    ['Klovainiai', 140.8, 166.7, 'Klovainių Švč. Trejybės bažnyčia', 'klovainiu-svc-trejybes-baznycia'],
+    ['Krekenava', 177.2, 344.8, 'Krekenavos Švč. M. Marijos Ėmimo į dangų bazilika', 'krekenavos-svc-m-marijos-emimo-i-dangu-bazilika'],
+    ['Kupiškis', 404.5, 209.0, 'Kupiškio Kristaus Žengimo į dangų bažnyčia', 'kupiskio-kristaus-zengimo-i-dangu-baznycia'],
+    ['Linkuva', 146.2, 97.2, 'Linkuvos Švč. M. Marijos Škaplierinės bažnyčia', 'linkuvos-svc-m-marijos-skaplierines-baznycia'],
+    ['Paįstrys', 239.6, 208.1, 'Paįstrio Švč. M. Marijos Globos bažnyčia', 'paistrio-svc-m-marijos-globos-baznycia'],
+    ['Pakruojis', 116.5, 145.8, 'Pakruojo šv. Jono Krikštytojo bažnyčia', 'pakruojo-sv-jono-krikstytojo-baznycia'],
+    ['Panemunis', 480.8, 108.6, 'Panemunio Švč. Trejybės bažnyčia', 'panemunio-svc-trejybes-baznycia'],
+    ['Panevėžys', 245.8, 258.0, 'Panevėžio (šv. Stanislovo) Kristaus Karaliaus katedra', 'panevezio-stanislovo-kristaus-karaliaus-katedra'],
+    ['Panevėžys', 245.8, 258.0, 'Panevėžio šv. apaštalų Petro ir Pauliaus bažnyčia', 'panevezio-sv-apastalu-petro-ir-povilo-baznycia'],
+    ['Raguvėlė', 323.6, 292.6, 'Raguvėlės šv. diakono Stepono bažnyčia', 'raguveles-sv-diakono-stepono-baznycia'],
+    ['Raguva', 312.8, 334.4, 'Raguvos Švč. M. Marijos Ėmimo į dangų bažnyčia', 'raguvos-svc-m-marijos-emimo-i-dangu-baznycia'],
+    ['Ramygala', 230.4, 357.1, 'Ramygalos šv. Jono Krikštytojo bažnyčia', 'ramygalos-sv-jono-krikstytojo-baznycia'],
+    ['Rokiškis', 561.9, 154.9, 'Rokiškio šv. apaštalo evangelisto Mato bažnyčia', 'rokiskio-sv-apastalo-evangelisto-mato-baznycia'],
+    ['Rozalimas', 123.6, 185.3, 'Rozalimo Švč. M. Marijos Vardo bažnyčia', 'rozalimo-svc-m-marijos-vardo-baznycia'],
+    ['Subačius', 345.6, 242.1, 'Subačiaus Švč. Trejybės bažnyčia', 'subaciaus-svc-trejybes-baznycia'],
+    ['Surdegis', 360.4, 286.7, 'Surdegio Švč. M. Marijos Ėmimo į dangų bažnyčia', 'surdegio-svc-m-marijos-emimo-i-dangu-baznycia'],
+    ['Šeduva', 91.1, 250.3, 'Šeduvos Šv. Kryžiaus Atradimo bažnyčia', 'seduvos-sv-kryziaus-atradimo-baznycia'],
+    ['Troškūnai', 376.1, 324.4, 'Troškūnų Švč. Trejybės bažnyčia', 'troskunu-svc-trejybes-baznycia'],
+    ['Vadokliai', 273.7, 366.2, 'Vadoklių Švč. Jėzaus Širdies bažnyčia', 'vadokliu-svc-jezaus-sirdies-baznycia'],
+    ['Žemaitkiemis', 404.0, 451.6, 'Žemaitkiemio šv. Kazimiero bažnyčia', 'zemaitkiemio-sv-kazimiero-baznycia'],
+];
+const SVG = 'http://www.w3.org/2000/svg';
+const labelLeft = [
+    'Krekenava',
+    'Paįstrys',
+    'Pakruojis',
+    'Panemunis',
+    'Raguva',
+    'Raguvėlė',
+    'Ramygala',
+    'Rokiškis',
+    'Rozalimas',
+];
+
+function initNavigation() {
+    const buttons = [...document.querySelectorAll('.control')];
+    let activeButton = document.querySelector('.active-btn');
+    let activeSection = document.querySelector('.active');
+    const open = (button) => {
+        activeButton.classList.remove('active-btn');
+        activeButton.removeAttribute('aria-current');
+        activeSection.classList.remove('active');
+        activeButton = button;
+        activeSection = document.getElementById(button.dataset.id);
+        activeButton.classList.add('active-btn');
+        activeButton.setAttribute('aria-current', 'true');
+        activeSection.classList.add('active');
+        window.scrollTo(0, 0);
+    };
+    buttons.forEach((button) => {
+        button.addEventListener('click', () => open(button));
     });
+}
+
+function initTheme() {
     document.querySelector('.theme-btn').addEventListener('click', () => {
         document.body.classList.toggle('light-mode');
     });
-    const closeCvMenus = (except) => {
+}
+
+function initCvMenus() {
+    const closeMenus = (except) => {
         document.querySelectorAll('.cv-menu[open]').forEach((menu) => {
             if (menu !== except) menu.open = false;
         });
     };
     document.addEventListener('click', (e) => {
-        closeCvMenus(e.target.closest('.cv-menu'));
+        closeMenus(e.target.closest('.cv-menu'));
     });
     document.addEventListener('keydown', (e) => {
-        if (e.key === 'Escape') closeCvMenus();
+        if (e.key === 'Escape') closeMenus();
     });
+}
 
-    // Portfolio: parish explorer. Rows: place, map x, map y, church, GeneAtlas page
-    const parishes = [
-        ['Klovainiai', 140.8, 166.7, 'Klovainių Švč. Trejybės bažnyčia', 'klovainiu-svc-trejybes-baznycia'],
-        ['Krekenava', 177.2, 344.8, 'Krekenavos Švč. M. Marijos Ėmimo į dangų bazilika', 'krekenavos-svc-m-marijos-emimo-i-dangu-bazilika'],
-        ['Kupiškis', 404.5, 209.0, 'Kupiškio Kristaus Žengimo į dangų bažnyčia', 'kupiskio-kristaus-zengimo-i-dangu-baznycia'],
-        ['Linkuva', 146.2, 97.2, 'Linkuvos Švč. M. Marijos Škaplierinės bažnyčia', 'linkuvos-svc-m-marijos-skaplierines-baznycia'],
-        ['Paįstrys', 239.6, 208.1, 'Paįstrio Švč. M. Marijos Globos bažnyčia', 'paistrio-svc-m-marijos-globos-baznycia'],
-        ['Pakruojis', 116.5, 145.8, 'Pakruojo šv. Jono Krikštytojo bažnyčia', 'pakruojo-sv-jono-krikstytojo-baznycia'],
-        ['Panemunis', 480.8, 108.6, 'Panemunio Švč. Trejybės bažnyčia', 'panemunio-svc-trejybes-baznycia'],
-        ['Panevėžys', 245.8, 258.0, 'Panevėžio (šv. Stanislovo) Kristaus Karaliaus katedra', 'panevezio-stanislovo-kristaus-karaliaus-katedra'],
-        ['Panevėžys', 245.8, 258.0, 'Panevėžio šv. apaštalų Petro ir Pauliaus bažnyčia', 'panevezio-sv-apastalu-petro-ir-povilo-baznycia'],
-        ['Raguvėlė', 323.6, 292.6, 'Raguvėlės šv. diakono Stepono bažnyčia', 'raguveles-sv-diakono-stepono-baznycia'],
-        ['Raguva', 312.8, 334.4, 'Raguvos Švč. M. Marijos Ėmimo į dangų bažnyčia', 'raguvos-svc-m-marijos-emimo-i-dangu-baznycia'],
-        ['Ramygala', 230.4, 357.1, 'Ramygalos šv. Jono Krikštytojo bažnyčia', 'ramygalos-sv-jono-krikstytojo-baznycia'],
-        ['Rokiškis', 561.9, 154.9, 'Rokiškio šv. apaštalo evangelisto Mato bažnyčia', 'rokiskio-sv-apastalo-evangelisto-mato-baznycia'],
-        ['Rozalimas', 123.6, 185.3, 'Rozalimo Švč. M. Marijos Vardo bažnyčia', 'rozalimo-svc-m-marijos-vardo-baznycia'],
-        ['Subačius', 345.6, 242.1, 'Subačiaus Švč. Trejybės bažnyčia', 'subaciaus-svc-trejybes-baznycia'],
-        ['Surdegis', 360.4, 286.7, 'Surdegio Švč. M. Marijos Ėmimo į dangų bažnyčia', 'surdegio-svc-m-marijos-emimo-i-dangu-baznycia'],
-        ['Šeduva', 91.1, 250.3, 'Šeduvos Šv. Kryžiaus Atradimo bažnyčia', 'seduvos-sv-kryziaus-atradimo-baznycia'],
-        ['Troškūnai', 376.1, 324.4, 'Troškūnų Švč. Trejybės bažnyčia', 'troskunu-svc-trejybes-baznycia'],
-        ['Vadokliai', 273.7, 366.2, 'Vadoklių Švč. Jėzaus Širdies bažnyčia', 'vadokliu-svc-jezaus-sirdies-baznycia'],
-        ['Žemaitkiemis', 404.0, 451.6, 'Žemaitkiemio šv. Kazimiero bažnyčia', 'zemaitkiemio-sv-kazimiero-baznycia'],
-    ];
-    const SVG = 'http://www.w3.org/2000/svg';
-    const labelLeft = [
-        'Krekenava',
-        'Paįstrys',
-        'Pakruojis',
-        'Panemunis',
-        'Raguva',
-        'Raguvėlė',
-        'Ramygala',
-        'Rokiškis',
-        'Rozalimas',
-    ];
+function initParishExplorer() {
     const markers = document.getElementById('parish-markers');
     const list = document.getElementById('parish-list');
     const count = document.getElementById('parish-count');
@@ -153,17 +171,17 @@
         filterParishes();
     });
     filterParishes();
+}
 
-    // Portfolio: photo viewer
+function initPhotoViewer() {
     const dialog = document.getElementById('photo-dialog');
     const photos = [...document.querySelectorAll('[data-photo]')];
     let current = 0;
     const showPhoto = (index) => {
         current = (index + photos.length) % photos.length;
-        const source = photos[current].querySelector('img');
         const image = dialog.querySelector('img');
-        image.src = source.src;
-        image.alt = source.alt;
+        image.src = photos[current].dataset.photo;
+        image.alt = photos[current].querySelector('img').alt;
         dialog.querySelector('p').textContent =
             photos[current].querySelector('.photo-caption').textContent;
     };
@@ -183,4 +201,10 @@
         if (e.key === 'ArrowLeft') showPhoto(current - 1);
         if (e.key === 'ArrowRight') showPhoto(current + 1);
     });
-})();
+}
+
+initNavigation();
+initTheme();
+initCvMenus();
+initParishExplorer();
+initPhotoViewer();

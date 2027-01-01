@@ -1,3 +1,197 @@
+/* Fonts are served from this site, so no third party can change or track them.
+   Poppins: OFL 1.1. Icons: Font Awesome Free 5.15.4 (CC BY 4.0, fonts OFL 1.1),
+   reduced to the icons listed below. To add an icon, rebuild the font subset. */
+@font-face {
+    font-family: 'Poppins';
+    font-weight: 400;
+    font-display: swap;
+    src: url('../fonts/poppins-latin-ext-400-normal.woff2') format('woff2');
+    unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+    font-family: 'Poppins';
+    font-weight: 500;
+    font-display: swap;
+    src: url('../fonts/poppins-latin-ext-500-normal.woff2') format('woff2');
+    unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+    font-family: 'Poppins';
+    font-weight: 600;
+    font-display: swap;
+    src: url('../fonts/poppins-latin-ext-600-normal.woff2') format('woff2');
+    unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+    font-family: 'Poppins';
+    font-weight: 700;
+    font-display: swap;
+    src: url('../fonts/poppins-latin-ext-700-normal.woff2') format('woff2');
+    unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+    font-family: 'Poppins';
+    font-weight: 800;
+    font-display: swap;
+    src: url('../fonts/poppins-latin-ext-800-normal.woff2') format('woff2');
+    unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+    font-family: 'Poppins';
+    font-weight: 400;
+    font-display: swap;
+    src: url('../fonts/poppins-latin-400-normal.woff2') format('woff2');
+    unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+    font-family: 'Poppins';
+    font-weight: 500;
+    font-display: swap;
+    src: url('../fonts/poppins-latin-500-normal.woff2') format('woff2');
+    unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+    font-family: 'Poppins';
+    font-weight: 600;
+    font-display: swap;
+    src: url('../fonts/poppins-latin-600-normal.woff2') format('woff2');
+    unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+    font-family: 'Poppins';
+    font-weight: 700;
+    font-display: swap;
+    src: url('../fonts/poppins-latin-700-normal.woff2') format('woff2');
+    unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+    font-family: 'Poppins';
+    font-weight: 800;
+    font-display: swap;
+    src: url('../fonts/poppins-latin-800-normal.woff2') format('woff2');
+    unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+    font-family: 'Font Awesome 5 Free';
+    font-weight: 900;
+    font-display: block;
+    src: url('../fonts/fa-solid-900.woff2') format('woff2');
+}
+@font-face {
+    font-family: 'Font Awesome 5 Free';
+    font-weight: 400;
+    font-display: block;
+    src: url('../fonts/fa-regular-400.woff2') format('woff2');
+}
+@font-face {
+    font-family: 'Font Awesome 5 Brands';
+    font-weight: 400;
+    font-display: block;
+    src: url('../fonts/fa-brands-400.woff2') format('woff2');
+}
+.fas,
+.far,
+.fab {
+    display: inline-block;
+    font-family: 'Font Awesome 5 Free';
+    font-style: normal;
+    font-weight: 400;
+    line-height: 1;
+    text-rendering: auto;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+.fas {
+    font-weight: 900;
+}
+.fab {
+    font-family: 'Font Awesome 5 Brands';
+}
+.fa-500px::before {
+    content: '\f26e';
+}
+.fa-adjust::before {
+    content: '\f042';
+}
+.fa-baby::before {
+    content: '\f77c';
+}
+.fa-briefcase::before {
+    content: '\f0b1';
+}
+.fa-chevron-left::before {
+    content: '\f053';
+}
+.fa-chevron-right::before {
+    content: '\f054';
+}
+.fa-download::before {
+    content: '\f019';
+}
+.fa-drafting-compass::before {
+    content: '\f568';
+}
+.fa-envelope::before {
+    content: '\f0e0';
+}
+.fa-envelope-open::before {
+    content: '\f2b6';
+}
+.fa-facebook-f::before {
+    content: '\f39e';
+}
+.fa-github::before {
+    content: '\f09b';
+}
+.fa-globe::before {
+    content: '\f0ac';
+}
+.fa-headphones::before {
+    content: '\f025';
+}
+.fa-home::before {
+    content: '\f015';
+}
+.fa-industry::before {
+    content: '\f275';
+}
+.fa-linkedin-in::before {
+    content: '\f0e1';
+}
+.fa-map-marker-alt::before {
+    content: '\f3c5';
+}
+.fa-newspaper::before {
+    content: '\f1ea';
+}
+.fa-phone-alt::before {
+    content: '\f879';
+}
+.fa-school::before {
+    content: '\f549';
+}
+.fa-sitemap::before {
+    content: '\f0e8';
+}
+.fa-tasks::before {
+    content: '\f0ae';
+}
+.fa-times::before {
+    content: '\f00d';
+}
+.fa-tv::before {
+    content: '\f26c';
+}
+.fa-university::before {
+    content: '\f19c';
+}
+.fa-user::before {
+    content: '\f007';
+}
+.fa-user-graduate::before {
+    content: '\f501';
+}
+
 * {
     margin: 0;
     padding: 0;
@@ -40,7 +234,7 @@ body {
     font-family: 'Poppins', sans-serif;
     font-size: 1.1rem;
     color: var(--color-white);
-    transition: all 0.4s ease-in-out;
+    transition: background-color 0.4s ease-in-out, color 0.4s ease-in-out;
 }
 
 a {
@@ -69,7 +263,6 @@ section {
 .container {
     display: none;
     transform: translateY(-100%) scale(0);
-    transition: all 0.4s ease-in-out;
     background-color: var(--color-primary);
 }
 
@@ -100,6 +293,7 @@ section {
 }
 .controls .control {
     padding: 1rem;
+    border: 0;
     cursor: pointer;
     background-color: var(--color-grey-4);
     width: 55px;
@@ -111,6 +305,11 @@ section {
     margin: 0.7rem 0;
     box-shadow: var(--box-shadow-1);
 }
+.controls .control:focus-visible,
+.theme-btn:focus-visible {
+    outline: 3px solid var(--color-secondary);
+    outline-offset: 3px;
+}
 .controls .control i {
     font-size: 1.2rem;
     color: var(--color-grey-2);
@@ -118,13 +317,14 @@ section {
 }
 .controls .active-btn {
     background-color: var(--color-secondary);
-    transition: all 0.4s ease-in-out;
+    transition: background-color 0.4s ease-in-out;
 }
 .controls .active-btn i {
     color: var(--color-white);
 }
 
 .theme-btn {
+    border: 0;
     top: 5%;
     right: 3%;
     width: 70px;
@@ -137,7 +337,7 @@ section {
     justify-content: center;
     align-items: center;
     box-shadow: 0 3px 15px rgba(0, 0, 0, 0.3);
-    transition: all 0.1s ease-in-out;
+    transition: transform 0.1s ease-in-out;
 }
 .theme-btn:active {
     transform: translateY(-3px);
@@ -160,7 +360,7 @@ section {
     position: relative;
 }
 .header-content .left-header .h-shape {
-    transition: all 0.4s ease-in-out;
+    transition: background-color 0.4s ease-in-out;
     width: 65%;
     height: 100%;
     background-color: var(--color-secondary);
@@ -176,13 +376,12 @@ section {
     width: 68%;
     margin-left: 4rem;
     background-color: var(--color-black);
-    transition: all 0.4s ease-in-out;
 }
 .header-content .left-header .image img {
     width: 100%;
     height: 100%;
     object-fit: cover;
-    transition: all 0.4s ease-in-out;
+    transition: filter 0.4s ease-in-out;
     filter: grayscale(100%);
 }
 .header-content .left-header .image img:hover {
@@ -220,7 +419,7 @@ section {
 .about-container .right-about .about-item {
     border: 1px solid var(--color-grey-5);
     border-radius: 5px;
-    transition: all 0.4s ease-in-out;
+    transition: transform 0.4s ease-in-out, border-color 0.4s ease-in-out, box-shadow 0.4s ease-in-out;
     box-shadow: 1px 2px 15px rgba(0, 0, 0, 0.1);
 }
 .about-container .right-about .about-item:hover {
@@ -585,12 +784,11 @@ section {
     background-color: var(--color-grey-5);
     border-radius: 5px;
     box-shadow: 1px 1px 20px rgba(0, 0, 0, 0.1);
-    transition: all 0.4s ease-in-out;
+    transition: transform 0.4s ease-in-out, box-shadow 0.4s ease-in-out, background-color 0.4s ease-in-out;
 }
 .blogs .blog:hover {
     box-shadow: 1px 1px 20px rgba(0, 0, 0, 0.3);
     transform: translateY(-5px);
-    transition: all 0.4s ease-in-out;
 }
 .blogs .blog:hover img {
     filter: grayscale(0);
@@ -604,7 +802,7 @@ section {
     border-top-left-radius: 5px;
     border-top-right-radius: 5px;
     filter: grayscale(100%);
-    transition: all 0.4s ease-in-out;
+    transition: filter 0.4s ease-in-out, transform 0.4s ease-in-out, box-shadow 0.4s ease-in-out;
 }
 .blogs .blog .blog-text {
     margin-top: -7px;
@@ -614,7 +812,7 @@ section {
 .blogs .blog .blog-text h4 {
     font-size: 1.5rem;
     margin-bottom: 0.7rem;
-    transition: all 0.4s ease-in-out;
+    transition: color 0.4s ease-in-out;
     cursor: pointer;
 }
 .blogs .blog .blog-text h4:hover {
@@ -675,7 +873,7 @@ section {
     height: 50px;
     border-radius: 50%;
     margin: 0 0.4rem;
-    transition: all 0.4s ease-in-out;
+    transition: background-color 0.4s ease-in-out, color 0.4s ease-in-out;
 }
 .contact-content-con .left-contact .contact-icon a:hover {
     background-color: var(--color-secondary);
@@ -755,18 +953,14 @@ section {
     top: 0;
     right: 0;
     transform: translateX(100%);
-    transition: all 0.4s ease-out;
+    transition: transform 0.4s ease-out, background-color 0.4s ease-out;
     z-index: -1;
-}
-.main-btn:hover {
-    transition: all 0.4s ease-out;
 }
 .main-btn:hover::before {
     width: 100%;
     height: 100%;
     background-color: var(--color-secondary);
     transform: translateX(0);
-    transition: all 0.4s ease-out;
 }
 
 .cv-menu {
@@ -822,7 +1016,7 @@ section {
     top: 50%;
     left: 50%;
     color: var(--color-grey-5);
-    transition: all 0.4s ease-in-out;
+    transition: color 0.4s ease-in-out;
     z-index: -1;
     transform: translate(-50%, -50%);
     font-weight: 800;
@@ -1139,4 +1333,11 @@ section {
     }
 }
 
-/*# sourceMappingURL=styles.css.map */
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation: none !important;
+        transition: none !important;
+    }
+}
